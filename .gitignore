@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Local run artifacts (do not publish)
+data/*.db
+data/*.txt
+data/logs/
+data/*.jsonl
+*.log
+
+# Keep exported partner tables if you want — comment out next line to include them
+# data/reports/

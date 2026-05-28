@@ -1,0 +1,8 @@
+Simulated delay (s),Realized PnL (USD),Trades (fills),Signals,Skipped fills,Edge gone (skipped),Avg pair cost drift,Session ID
+0s,-518.03,70,242,172,119,+0.0219,realistic6h_lat0s
+0.2s,1457.09,70,248,178,113,+0.0283,realistic6h_lat0_2s
+0.5s,-261.35,63,243,180,116,+0.0208,realistic6h_lat0_5s
+1s,-658.55,70,239,169,124,+0.0241,realistic6h_lat1s
+1.5s,-332.47,56,233,177,123,+0.0179,realistic6h_lat1_5s
+2s,-913.46,58,248,190,116,+0.0173,realistic6h_lat2s
+3s,160.72,63,237,174,118,+0.0255,realistic6h_lat3s
